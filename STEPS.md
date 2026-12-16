@@ -1,6 +1,6 @@
 # API de utilidades
 
-Variante `{{variant}}` · seed `{{seed}}`
+Variante `c` · seed `fc5c-be64`
 
 Os passos deste desafio estão na issue **Desafio SkillProof** (o README leva até ela) e salvos em
 `.github/steps/` (`1-step.md`, `2-step.md` e `3-step.md`). A cada push na `main` que altere um
